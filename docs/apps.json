@@ -42,6 +42,14 @@
       "published": true
     },
     {
+      "name": "Gift Catch",
+      "folder": "gitcatch",
+      "tag": "Game",
+      "description": "Steer Santa’s sleigh, catch falling presents, and dodge the coal for 60 seconds.",
+      "icon": "gitcatch/icon.png",
+      "published": true
+    },
+    {
       "name": "Goo Patrol",
       "folder": "goopatrol",
       "tag": "Game",
