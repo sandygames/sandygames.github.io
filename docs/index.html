@@ -311,7 +311,14 @@
         min-height: 168px;
         display: grid;
         place-items: center;
+        background: linear-gradient(135deg, #ffe4a8, #ffd18d);
       }
+
+      .game-card:nth-child(6n+2) .game-art { background: linear-gradient(135deg, #ccefe8, #a1e0d7); }
+      .game-card:nth-child(6n+3) .game-art { background: linear-gradient(135deg, #dfe9ff, #c5d8ff); }
+      .game-card:nth-child(6n+4) .game-art { background: linear-gradient(135deg, #ffd6cc, #ffc1b3); }
+      .game-card:nth-child(6n+5) .game-art { background: linear-gradient(135deg, #e6dcff, #d4c8ff); }
+      .game-card:nth-child(6n+6) .game-art { background: linear-gradient(135deg, #fff1c9, #ffe08a); }
 
       .game-art img,
       .game-mark {
@@ -522,7 +529,88 @@
             </p>
           </div>
 
-          <div class="gallery-grid" id="app-grid"></div>
+          <div class="gallery-grid" id="app-grid">
+            <a class="card game-card" href="bittypals/">
+              <div class="game-art" aria-hidden="true">
+                <img src="bittypals/app-icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Game</span>
+                <h3>BittyPals</h3>
+                <p>A pixel cat companion. Feed, play, clean up, and let them sleep so happiness stays high.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="demohero/">
+              <div class="game-art" aria-hidden="true">
+                <img src="demohero/demohero-icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Video</span>
+                <h3>DemoHero</h3>
+                <p>Record screen, camera, and voice in one take, then trim and export a product demo.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="drawise/">
+              <div class="game-art" aria-hidden="true">
+                <img src="drawise/icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Drawing</span>
+                <h3>Drawise</h3>
+                <p>Trace the red lines and learn to draw cute animals, one easy step at a time.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="goodoku/">
+              <div class="game-art" aria-hidden="true">
+                <img src="goodoku/icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Puzzle</span>
+                <h3>Goodoku</h3>
+                <p>A cozy logic puzzle. Place one goo in every row, column, and color, and keep them from touching.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="goopatrol/">
+              <div class="game-art" aria-hidden="true">
+                <span class="game-mark">G</span>
+              </div>
+              <div class="game-content">
+                <span class="tag">Game</span>
+                <h3>Goo Patrol</h3>
+                <p>A kid-friendly landscape shooter. Pop goo, tidy four worlds, and dash out of trouble.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="inkdoodles/">
+              <div class="game-art" aria-hidden="true">
+                <img src="inkdoodles/icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Game</span>
+                <h3>Ink Doodles</h3>
+                <p>Flick ink at doodles on notebook paper before they cross the red margin.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="lastchair/">
+              <div class="game-art" aria-hidden="true">
+                <img src="lastchair/app-icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Ski</span>
+                <h3>LastChair</h3>
+                <p>Record every ski and snowboard run — route, speed, vertical, and slope — privately on your phone.</p>
+              </div>
+            </a>
+            <a class="card game-card" href="stopmotionpop/">
+              <div class="game-art" aria-hidden="true">
+                <img src="stopmotionpop/assets/icon.png" alt="">
+              </div>
+              <div class="game-content">
+                <span class="tag">Video</span>
+                <h3>StopMotionPop</h3>
+                <p>Make stop-motion movies in minutes. No account, and frames stay on the device until you share them.</p>
+              </div>
+            </a>
+          </div>
           <p class="gallery-status" id="app-status" hidden></p>
 
           <div class="cta">More magical projects are on the way ✨</div>
@@ -633,7 +721,9 @@
           renderApps(Array.isArray(config.apps) ? config.apps : []);
         })
         .catch(() => {
-          showStatus("The app list could not be loaded.");
+          if (!grid.children.length) {
+            showStatus("The app list could not be loaded.");
+          }
         });
     </script>
   </body>
