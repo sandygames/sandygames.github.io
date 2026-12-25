@@ -58,6 +58,14 @@
       "published": false
     },
     {
+      "name": "Ink Doodles",
+      "folder": "inkdoodles",
+      "tag": "Game",
+      "description": "Flick ink at doodles on notebook paper before they cross the red margin.",
+      "icon": "inkdoodles/icon.png",
+      "published": true
+    },
+    {
       "name": "LastChair",
       "folder": "lastchair",
       "tag": "Ski",
