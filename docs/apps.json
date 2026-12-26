@@ -10,6 +10,14 @@
       "published": true
     },
     {
+      "name": "Cat Clash",
+      "folder": "catclash",
+      "tag": "Game",
+      "description": "Place sword cats beside the road, merge matching cats, and stop the pirate bosses.",
+      "icon": "catclash/icon.png",
+      "published": true
+    },
+    {
       "name": "DemoHero",
       "folder": "demohero",
       "tag": "Video",
